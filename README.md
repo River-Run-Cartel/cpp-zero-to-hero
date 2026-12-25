@@ -89,7 +89,18 @@ Congratulations. You've completed the core programming loop: write, compile, run
 
 **Free:** this introduction and public previews.
 
-**Paid course units:** The written core comprises six units of five lessons each. The previous full-library subscription is closed to new members. Individual paid unit listings are being prepared on [Patreon](https://www.patreon.com/cw/PlsDntChase); the free orientation remains available here. Recorded videos are not yet available.
+**Paid course units: A$5 each (one-time web purchase), A$30 for all six.** Buy only the unit you need. Each includes five complete written lesson kits, source examples, exercises, quizzes, answers, QA notes, unit artwork and extra practice prompts. Recorded videos are not yet available. No membership subscription is required. Patreon displays a higher price for iOS purchases.
+
+| Unit | Lessons | Purchase |
+|---|---|---|
+| 1. First Steps | 01–05 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179345559) |
+| 2. Useful Programs | 06–10 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179345663) |
+| 3. Real C++ | 11–15 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-c-179345704) |
+| 4. Reliable Code | 16–20 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179345722) |
+| 5. Stop Guessing | 21–25 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179345738) |
+| 6. Ship It | 26–30 | [A$5 on Patreon](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179345753) |
+
+[Browse all six units on Patreon](https://www.patreon.com/cw/PlsDntChase/shop). The previous full-library subscription is closed to new members; this GitHub orientation remains free.
 
 Technical QA: this free example, the edited version and the intentional missing-semicolon failure were checked with GCC 14.2 on Linux. The Windows/MSVC learner paths for the first three full lessons were independently tested on Windows 11 x64; other native Windows paths and macOS/Clang remain untested. Individual lesson QA reports disclose actual verification and limitations.
 
