@@ -83,18 +83,14 @@ Congratulations. You've completed the core programming loop: write, compile, run
 | 5. Stop guessing | Debugging, testing, performance, ranges, concurrency |
 | 6. Ship it | Architecture, native Windows UI, modern C++, release, capstone |
 
-30 full lessons planned (about 29 hours 35 minutes of guided work and labs). These estimates are not a deadline or a guarantee of mastery.
+30 full written lessons completed (about 29 hours 35 minutes of planned guided work and labs). These estimates are not a deadline or a guarantee of mastery.
 
 ## Membership
 
 **Free:** this introduction and public previews.
 
-**Planned paid membership: A$14.99/month.** Includes all released full lesson kits, source files, labs, quizzes and answer keys. Two written lesson kits are prepared:
-- Lesson 01: Hello, Compiler — 30 minutes.
-- Lesson 02: Variables: Name Your Crap — 35 minutes.
+**Planned paid membership: A$14.99/month.** The 30-lesson written core is complete: full lesson kits, source files, labs, quizzes, answer keys, recording scripts and a multi-file capstone. Advanced companion volumes are in development. Recorded videos are not yet available. **The paid checkout is not open yet. Follow this repository for launch news.** No payment is requested here.
 
-More lessons are in production. Video recording scripts are prepared; recorded videos are not yet available. **The paid checkout is not open yet. Follow this repository for launch news.** No payment is requested here.
-
-Technical QA: this free example, the edited version and the intentional missing-semicolon failure were checked with GCC 14.2 on Linux. Windows/MSVC and macOS/Clang directions are provided but not yet executed in QA.
+Technical QA: this free example, the edited version and the intentional missing-semicolon failure were checked with GCC 14.2 on Linux. The Windows/MSVC learner paths for the first three full lessons were independently tested on Windows 11 x64; other native Windows paths and macOS/Clang remain untested. Individual lesson QA reports disclose actual verification and limitations.
 
 Copyright PlsDntChase. You may copy, modify and run the free example for your own learning. The full members-only kits are separate and are not included here.
