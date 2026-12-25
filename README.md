@@ -1,3 +1,5 @@
+![C++ Zero to Hero — free introduction by PlsDntChase](hero.svg)
+
 # C++ Zero to Hero
 ### By PlsDntChase | Free introduction
 
@@ -20,7 +22,7 @@ Installation may take longer than the lesson. No need to install every compiler.
 
 ### 2. Meet your first program
 
-Save this as `first_step.cpp` in a writable practice folder. A source file is plain text. The compiler and linker turn it into an executable that the operating system can run.
+Save this as [`first_step.cpp`](first_step.cpp) in a writable practice folder. A source file is plain text. The compiler and linker turn it into an executable that the operating system can run.
 
 ```cpp
 #include <iostream>
