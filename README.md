@@ -89,7 +89,9 @@ Congratulations. You've completed the core programming loop: write, compile, run
 
 **Free:** this introduction and public previews.
 
-**Planned paid membership: A$14.99/month.** The 30-lesson written core is complete: full lesson kits, source files, labs, quizzes, answer keys, recording scripts and a multi-file capstone. Advanced companion volumes are in development. Recorded videos are not yet available. **The paid checkout is not open yet. Follow this repository for launch news.** No payment is requested here.
+**Paid membership: A$14.99/month on Patreon.** The 30-lesson written core is now available: full lesson kits, source files, labs, quizzes, answer keys, recording scripts and a multi-file capstone. Advanced companion volumes are in development. Recorded videos are not yet available.
+
+[**Get the complete 30-lesson course on Patreon**](https://www.patreon.com/PlsDntChase/posts/c-zero-to-hero-179343549) · Select the **C++ Zero to Hero — Full Library** tier. Membership is recurring; cancellation and checkout are handled by Patreon. The GitHub orientation remains free.
 
 Technical QA: this free example, the edited version and the intentional missing-semicolon failure were checked with GCC 14.2 on Linux. The Windows/MSVC learner paths for the first three full lessons were independently tested on Windows 11 x64; other native Windows paths and macOS/Clang remain untested. Individual lesson QA reports disclose actual verification and limitations.
 
