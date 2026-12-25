@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="500" viewBox="0 0 1280 500" role="img" aria-labelledby="title desc">
+<title id="title">C++ Zero to Hero by PlsDntChase</title><desc id="desc">Free introduction. 30 lessons planned. Write, break, fix, ship.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#0a0c14"/><stop offset="1" stop-color="#261041"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#ff516c"/><stop offset="1" stop-color="#b68cff"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="1280" height="500" rx="28" fill="url(#bg)"/>
+<rect width="1280" height="500" rx="28" fill="url(#grid)"/>
+<rect x="60" y="56" width="226" height="38" rx="19" fill="#402039" stroke="#ff516c"/>
+<text x="173" y="82" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="18" fill="#ffd5dc">FREE INTRODUCTION</text>
+<text x="60" y="214" font-family="Arial,sans-serif" font-size="99" font-weight="bold" fill="#faf7ff">C++ ZERO</text>
+<text x="60" y="314" font-family="Arial,sans-serif" font-size="99" font-weight="bold" fill="url(#accent)">TO HERO</text>
+<text x="64" y="365" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="#d4cae6">BY PLSDNTCHASE</text>
+<text x="64" y="427" font-family="Arial,sans-serif" font-size="25" fill="#b8accb">Write. Break. Fix. Ship.</text>
+<rect x="763" y="82" width="457" height="336" rx="18" fill="#10101b" stroke="#8a6cb8" stroke-width="2"/>
+<path d="M763 128H1220" stroke="#392d52" stroke-width="2"/>
+<circle cx="788" cy="105" r="6" fill="#ff516c"/><circle cx="808" cy="105" r="6" fill="#ffd16b"/><circle cx="828" cy="105" r="6" fill="#7cf0d0"/>
+<text x="851" y="111" font-family="monospace" font-size="15" fill="#c6bad8">first_step.cpp</text>
+<g font-family="monospace" font-size="18" fill="#f4ecff">
+<text x="787" y="170" fill="#b68cff">#include &lt;iostream&gt;</text>
+<text x="787" y="206"><tspan fill="#ff82a0">int</tspan> main() {</text>
+<text x="807" y="242"><tspan fill="#b68cff">std::cout</tspan> &lt;&lt; <tspan fill="#7cf0d0">"First step: done!\n"</tspan>;</text>
+<text x="807" y="278"><tspan fill="#ff82a0">return</tspan> 0;</text>
+<text x="787" y="314">}</text>
+</g>
+<rect x="783" y="345" width="417" height="50" rx="10" fill="#17362e"/>
+<text x="803" y="375" font-family="monospace" font-size="18" fill="#94f3cf">OUTPUT  First step: done!</text>
+</svg>
